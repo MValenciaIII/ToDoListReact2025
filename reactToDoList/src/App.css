@@ -1,0 +1,8 @@
+.stickyNoteItem {
+  background-color: lightyellow;
+  border: solid lightgray 1px ;
+}
+
+.completed {
+  text-decoration: line-through;
+}
